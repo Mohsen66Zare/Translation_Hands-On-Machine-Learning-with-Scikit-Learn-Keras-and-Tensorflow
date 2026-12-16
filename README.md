@@ -57,3 +57,7 @@ Hands-On-Machine-Learning-with-Scikit-Learn-Keras-and-Tensorflow
 <div align="center">
 ساخته شده با ❤️ و اشتیاق برای جامعه مهندسی و هوش مصنوعی ایران
 </div>
+
+<img width="521" height="668" alt="تصویر جلد بخش دوم کتاب" src="https://github.com/user-attachments/assets/11e5bf4e-46db-4629-97ae-5bd405aec54c" />
+<img width="517" height="667" alt="تصویر جلد بخش اول کتاب" src="https://github.com/user-attachments/assets/349a4474-17a5-4417-8553-092818a90cca" />
+
