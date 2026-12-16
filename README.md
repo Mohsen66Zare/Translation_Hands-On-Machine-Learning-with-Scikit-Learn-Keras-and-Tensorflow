@@ -42,7 +42,7 @@ Hands-On-Machine-Learning-with-Scikit-Learn-Keras-and-Tensorflow
 ## 👤 درباره مترجم
 * **نام:** محسن زارع
 * **حوزه تخصصی:** مهندسی الکترونیک، اینترنت اشیاء (IoT)، سیستم‌های امبدد و توسعه سیستم‌های هوشمند.
-* **ارتباط با مترجم:** [`com.gmail@zare7m`](mailto:com.gmail@zare7m)
+* **ارتباط با مترجم:** [`com.gmail@zare7m`](mailto:m7zare@gmail.com)
 
 ---
 
