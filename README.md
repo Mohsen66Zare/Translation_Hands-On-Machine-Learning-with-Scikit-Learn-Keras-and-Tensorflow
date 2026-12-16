@@ -44,6 +44,10 @@ Hands-On-Machine-Learning-with-Scikit-Learn-Keras-and-Tensorflow
 * **حوزه تخصصی:** مهندسی الکترونیک، اینترنت اشیاء (IoT)، سیستم‌های امبدد و توسعه سیستم‌های هوشمند.
 * **ارتباط با مترجم:** [`com.gmail@zare7m`](mailto:m7zare@gmail.com)
 
+[![Download PDF](https://img.shields.io/badge/Download-Part%201%20(Google%20Drive)-blue?style=for-the-badge&logo=googledrive)](https://drive.google.com/drive/folders/1-oHmbvTlMuqlw77PcsRhph-TZoVD_3dE?usp=sharing)
+[![Download PDF](https://img.shields.io/badge/Download-Part%202%20(Google%20Drive)-success?style=for-the-badge&logo=googledrive)](https://drive.google.com/drive/folders/1-oHmbvTlMuqlw77PcsRhph-TZoVD_3dE?usp=sharing)
+
+
 ---
 
 ## ⚠️ سلب مسئولیت و حقوق نشر (Copyright Notice)
